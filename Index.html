@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Information Form</title>
+</head>
+<body style="background-color: rgb(193, 236, 222);">
+    <form>
+        <h1>Student Information Form</h1>
+        <fieldset>
+            <legend>Personal Information</legend>
+            <label for="name">Full Name: *</label>
+            <input type="text" id="name" name="Username" placeholder="Enter your Full Name" required>
+            <br><br>
+            <label for="email">Email: *</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+            <br><br>
+            <label for="password">Password: *</label>
+            <input type="password" id="password" name="password" placeholder="Enter a strong password" required>
+            <br><br>
+            <label for="DOB">Date Of Birth:</label>
+            <input type="date" id="DOB" name="DOB">
+            <br><br>
+            <label for="Bio">Short Bio:</label>
+            <textarea name="area" id="Bio" rows="10" cols="20">Tell us about yourself...</textarea>
+            <br><br>
+
+            <fieldset>
+                <legend>Genger</legend>
+             <label>
+            <input type="radio" name="Gender" value="Male" checked> Male <br>
+            <input type="radio" name="Gender" value="Female"> Female <br>
+            <input type="radio" name="Gender" value="other"> other <br>
+
+            </label>
+            </fieldset>
+            <br><br>
+
+            <fieldset>
+                <legend>Areas of Interest</legend>
+                <label>
+                    <input type="checkbox" name="webdeveloper" value="webdeveloper">Webdeveloper <br>
+                    <input type="checkbox" name="Artificial Intelligence" value="Artificial Intelligence">Artificial Intelligence <br>
+                    <input type="checkbox" name="Data Science" value="Data Science">Data Science <br>
+                </label>
+            </fieldset><br><br>
+            <fieldset>
+                <legend>Programming Skill Level</legend>
+                <label for="range">Rate your skill (0 to 10)</label> <br>
+                <input type="range" id="range" name="radio">
+            </fieldset><br><br>
+            <fieldset>
+                <legend>Upload Your Photo</legend>
+                <input type="file" name="file" accept=".jpg, .png, .pdf">
+            </fieldset>
+            <button type="submit">SUBMIT</button>
+            <button type="reset">RESET</button>
+
+    </form>
+</body>
+</html>
